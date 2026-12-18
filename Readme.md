@@ -1,4 +1,4 @@
-# 🔗 URL Shortener API
+ 🔗 URL Shortener API
 
 A RESTful URL Shortener backend built with **Node.js**, **Express**, and **MongoDB**. It allows users to register, log in, and create shortened URLs that redirect to original long URLs.
 
